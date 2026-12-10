@@ -150,10 +150,11 @@ export default function HomeScreen() {
     }
   };
 
-  const renderCategory = ({ item }: { item: Category }) => {
+  const renderCategory = ({ item, index }: { item: Category; index: number }) => {
     const isSelected = selectedCategory?.title === item.title;
     return (
       <StyledButton
+        hasTVPreferredFocus={deviceType === "tv" && index === 0}
         text={item.title}
         onPress={() => handleCategorySelect(item)}
         isSelected={isSelected}

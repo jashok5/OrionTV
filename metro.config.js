@@ -26,7 +26,7 @@ const config = getDefaultConfig(projectRoot);
 // }
 
 // This can be replaced with `find-yarn-workspace-root`
-const monorepoRoot = path.resolve(projectRoot, "../..");
+const monorepoRoot = projectRoot;
 
 // 1. Watch all files within the monorepo
 config.watchFolders = [monorepoRoot];

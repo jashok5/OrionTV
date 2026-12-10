@@ -23,13 +23,15 @@
             "newArchEnabled": false
           },
           "android": {
+            "minSdkVersion": 22,
             "newArchEnabled": false,
             "enableProguardInReleaseBuilds": true,
             "enableShrinkResourcesInReleaseBuilds": true
           }
         }
       ],
-      "expo-router"
+      "expo-router",
+      "./plugins/withAndroid22"
     ],
     "experiments": {
       "typedRoutes": true
